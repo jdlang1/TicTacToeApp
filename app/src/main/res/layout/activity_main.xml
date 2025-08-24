@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="413dp"
+        android:layout_height="580dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginBottom="148dp"
+        android:contentDescription="Tic Tac Toe Board"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/tic_tac_toe_board" />
+
+    <TextView
+        android:id="@+id/textCell1"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell1OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell2"
+        app:layout_constraintEnd_toStartOf="@+id/textCell2"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell2"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="174dp"
+        android:onClick="txtCell2OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.501"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imageView"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell3"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell3OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell2"
+        app:layout_constraintStart_toEndOf="@+id/textCell2"
+        tools:text="O" />
+
+    <TextView
+        android:id="@+id/textCell4"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell4OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell5"
+        app:layout_constraintEnd_toEndOf="@+id/textCell1"
+        app:layout_constraintStart_toStartOf="@+id/textCell1"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell5"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell5OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintEnd_toEndOf="@+id/textCell2"
+        app:layout_constraintStart_toStartOf="@+id/textCell2"
+        app:layout_constraintTop_toBottomOf="@+id/textCell2"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell6"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell6OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell5"
+        app:layout_constraintEnd_toEndOf="@+id/textCell3"
+        app:layout_constraintStart_toStartOf="@+id/textCell3"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell7"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell7OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell8"
+        app:layout_constraintEnd_toEndOf="@+id/textCell4"
+        app:layout_constraintStart_toStartOf="@+id/textCell4"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell8"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell8OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintEnd_toEndOf="@+id/textCell5"
+        app:layout_constraintStart_toStartOf="@+id/textCell5"
+        app:layout_constraintTop_toBottomOf="@+id/textCell5"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textCell9"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:onClick="txtCell9OnClick"
+        android:textAlignment="center"
+        android:textSize="90sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textCell8"
+        app:layout_constraintEnd_toEndOf="@+id/textCell6"
+        app:layout_constraintStart_toStartOf="@+id/textCell6"
+        tools:text="X" />
+
+    <TextView
+        android:id="@+id/textPlayerWins"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Player Wins: 0"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="@+id/textCell7"
+        app:layout_constraintTop_toBottomOf="@+id/textCell7" />
+
+    <TextView
+        android:id="@+id/textComputerWins"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Computer Wins: 0"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="@+id/textCell7"
+        app:layout_constraintTop_toBottomOf="@+id/textPlayerWins" />
+
+    <TextView
+        android:id="@+id/textDraws"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Draws: 0"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="@+id/textCell7"
+        app:layout_constraintTop_toBottomOf="@+id/textComputerWins" />
+
+    <Button
+        android:id="@+id/btnNewGame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="230dp"
+        android:onClick="btnNewGameOnClick"
+        android:text="New Game"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <Button
+        android:id="@+id/btnPlayerGoesFirst"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="230dp"
+        android:onClick="btnPlayerGoesFirstOnClick"
+        android:text="Player Goes First"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/btnComputerGoesFirst"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:onClick="btnComputerGoesFirstOnClick"
+        android:text="Computer Goes First"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnPlayerGoesFirst"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/btnEasyComputer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="230dp"
+        android:onClick="btnEasyComputerOnClick"
+        android:text="Easy Computer"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/btnHardComputer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:onClick="btnHardComputerOnClick"
+        android:text="Hard Computer"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnEasyComputer"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/btnChangeSettings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:onClick="btnChangeSettingsOnClick"
+        android:text="Change Settings"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnNewGame"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/btnResetScores"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:onClick="btnResetScoresOnClick"
+        android:text="Reset Scores"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnChangeSettings"
+        tools:visibility="invisible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
